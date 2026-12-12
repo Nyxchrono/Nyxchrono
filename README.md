@@ -1,5 +1,5 @@
 - 👋 Hi, I’m: @Nyxchrono
-- 👀 I’m interested in: computers
+- 👀 I’m interested in: computers, robotics, systems, engineering
 - 🌱 I’m currently learning: a few programming languages
 
 <!---
